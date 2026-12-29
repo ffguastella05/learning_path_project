@@ -1,20 +1,20 @@
-# Water Alarm 
+# Water Alarm
 
-The objective of this project is to make a PCB for a water alarm that detects water leaks or flooding and sound a buzzer, while familiarizing myself with the KiCad software and its shortcuts.
+The objective of this project is to make a PCB for a water alarm that detects water leaks or flooding and sounds a buzzer, while familiarizing myself with the KiCad software and its shortcuts.
 
 ## Schematic
-![Schematic](images/Image 12-28-26 at 8.08 PM.png)
+![Schematic](learning_proj/images/schematic.png)
 
 ## Board
-![Board](images/Image 12-28-26 at 8.07 PM (1).png)
+![Board](learning_proj/images/board.png)
 
 ## 3D view
-![3D view](images/Image 12-28-26 at 8.08 PM (1).png)
+![3D view](learning_proj/images/3d-view.png)
 
 ## Manufacturer
 JLCPCB accepted my files.
-![JLCPCB](images/Image 12-28-26 at 8.06 PM.png)
+![JLCPCB](learning_proj/images/jlcpcb.png)
 
 ## Price
 $2.00 for 5 boards, PCB only, without assembly or shipping.
-![Price](images/Image 12-28-26 at 8.10 PM.png)
+![Price](learning_proj/images/price.png)
